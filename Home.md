@@ -2,14 +2,14 @@ Welcome to the Dj HITMan wiki!
 
 Goal: Solution to streamline turk-work.  Utilize the automation and open source tools to parse, format, and analyze the data and prep for human final review.  For HIT (Human Intelligence tasks) work items, the automation will efficiently do the work of processing and layout out the tasks and wait for human approval (read/approve/done).
 
-Day 1 Plan: Learn turk flow and develop home-grown automation engine
+Day 1 Plan: Learn turk flow and develop home-grown automation engine.  Collect BL of HITs. Focus on OCR and transcribing work items.
 
 TODOs:
 
 # Stages of Dev
  * Register and gain approval with Amazon's turking service
  * Build account HIT/Acceptance rate
- * Eyeball trends and times
+ * Eyeball and record trends and times of work items
 
 # mTurk Trends
  * Monday 10/1

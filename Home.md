@@ -16,6 +16,9 @@ TODOs:
  * * ~ 650 total HITs 10:10AM
  * * Hot HITs: Transcribe and Audio captioning, scrape LinkedIn profile, Find URL for hotels, Collect data about a business
 
+ * * ~ 599 total HITs 10:30AM
+ * * Hot HITs: Market Surveys, Object segmentation, reformatting text 
+
 # Automation Engine TODOs
  * Wait for window
  * Find item by text/label

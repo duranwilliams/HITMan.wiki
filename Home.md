@@ -39,3 +39,6 @@ TODOs:
  * Github Repo (Done)
 
 # Extensibility and Mobile Access Research (for remote work)
+ * More machines (virtual ideally)
+ * Different types of HITs
+ * Different turk client

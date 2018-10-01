@@ -1,8 +1,12 @@
 Welcome to the Dj HITMan wiki!
 
-Goal: Solution to streamline turk-work
+Goal: Solution to streamline turk-work.  Utilize the automation and open source tools to parse, format, and analyze the data and prep for human final review.
 
 TODOs:
+
+# Stages of workflow
+ * Register and gain approval with Amazon's turking service
+ * d
 
 # Turk workflow 
  * Transcribe visual (receipts printouts etc) 

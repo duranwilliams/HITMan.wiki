@@ -2,11 +2,26 @@ Welcome to the Dj HITMan wiki!
 
 Goal: Solution to streamline turk-work.  Utilize the automation and open source tools to parse, format, and analyze the data and prep for human final review.  For HIT (Human Intelligence tasks) work items, the automation will efficiently do the work of processing and layout out the tasks and wait for human approval (read/approve/done).
 
+Day 1 Plan: Learn turk flow and develop home-grown automation engine
+
 TODOs:
 
 # Stages of Dev
  * Register and gain approval with Amazon's turking service
- * d
+ * Build account HIT/Acceptance rate
+ * Eyeball trends and times
+
+# mTurk Trends
+ * Monday 10/1
+ * * ~ 650 total HITs 10:10AM
+ * * Hot HITs: Transcribe and Audio captioning, scrape LinkedIn profile, Find URL for hotels, Collect data about a business
+
+# Automation Engine TODOs
+ * Wait for window
+ * Find item by text/label
+ * Button Click (left/right/hold)
+ * Sendkeys
+ * Copypasta 
 
 # Turk workflow 
  * Transcribe visual (receipts printouts etc) 
@@ -18,6 +33,8 @@ TODOs:
 # Tech Needed (IDE/Scripts/OCR)
  * VS 2017 Free Edition
  * Tessaract/IronOCR? (TODO: 3rd party research)
+ * Spellchecker for string validation
+ * Audio to Text
  * Mobile VM (TODO)
  * Github Repo (Done)
 

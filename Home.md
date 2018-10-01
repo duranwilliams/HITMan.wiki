@@ -1,10 +1,10 @@
 Welcome to the Dj HITMan wiki!
 
-Goal: Solution to streamline turk-work.  Utilize the automation and open source tools to parse, format, and analyze the data and prep for human final review.
+Goal: Solution to streamline turk-work.  Utilize the automation and open source tools to parse, format, and analyze the data and prep for human final review.  For HIT (Human Intelligence tasks) work items, the automation will efficiently do the work of processing and layout out the tasks and wait for human approval (read/approve/done).
 
 TODOs:
 
-# Stages of workflow
+# Stages of Dev
  * Register and gain approval with Amazon's turking service
  * d
 
@@ -14,7 +14,10 @@ TODOs:
  * Transcribe audio
  * Survey work
 
-# Scripts/OCR Needed
- * Tessaract/IronOCR?
+# Tech Needed (IDE/Scripts/OCR)
+ * VS 2017 Free Edition
+ * Tessaract/IronOCR? (TODO: 3rd party research)
+ * Mobile VM (TODO)
+ * Github Repo (Done)
 
-# Extensibility and Mobile Access (for remote work)
+# Extensibility and Mobile Access Research (for remote work)

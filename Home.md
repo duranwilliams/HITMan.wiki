@@ -10,6 +10,7 @@ TODOs:
 
 # Turk workflow 
  * Transcribe visual (receipts printouts etc) 
+ * Find the Thing (ex. Find rental property address)
  * SEO and copy pasta tasks
  * Transcribe audio
  * Survey work

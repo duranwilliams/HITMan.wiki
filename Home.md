@@ -4,6 +4,8 @@ Goal: Solution to streamline turk-work.  Utilize the automation and open source 
 
 Day 1 Plan: Learn turk flow and develop home-grown automation engine.  Investigate creating an 'Approval View' for human approval.  Collect BL of HITs. Focus on OCR and transcribing work items.
 
+Week 1 Plan: Install and configure IDE.  Begin automation engine.  Create DTO for info in HITs.
+
 TODOs:
 
 # Stages of Dev
